@@ -169,6 +169,9 @@
     "x-scheme-handler/about" = "brave-browser.desktop";
     "x-scheme-handler/unknown" = "brave-browser.desktop";
 
+    # Open plain text files using gedit.
+    "text/plain" = "org.gnome.gedit.desktop";
+
     # Open .csv files using gedit.
     "text/csv" = "org.gnome.gedit.desktop";
     "text/comma-separated-values" = "org.gnome.gedit.desktop";
