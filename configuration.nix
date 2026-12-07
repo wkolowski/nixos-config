@@ -137,6 +137,7 @@
     #unstablePkgs.claude-code
     unstablePkgs.codex
 
+    /*
     (texlive.combine
       {
         inherit (texlive)
@@ -146,7 +147,8 @@
         minted
         ;
       })
-    python3Packages.pygments graphviz
+    */
+    #python3Packages.pygments graphviz
     ghc haskellPackages.haskell-language-server
 
     coq_8_20 coqPackages_8_20.coqide coqPackages_8_20.coq-lsp rocqPackages.vsrocq-language-server coqPackages_8_20.vscoq-language-server (lib.getBin coqPackages_8_20.vscoq-language-server)
