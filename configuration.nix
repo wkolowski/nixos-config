@@ -17,6 +17,8 @@
     timeout = 1;
   };
 
+  boot.kernelParams = [ "button.lid_init_state=open" ];
+
   systemd.sleep.settings.Sleep =
   {
     # suspend is not allowed.

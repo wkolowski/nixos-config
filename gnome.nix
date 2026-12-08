@@ -110,6 +110,11 @@
           disable-lock-screen = true;
         };
 
+        "org/gnome/desktop/screensaver" =
+        {
+          lock-enabled = false;
+        };
+
         "org/gnome/shell" =
         {
           # Skip the tutorial.
