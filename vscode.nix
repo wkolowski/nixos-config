@@ -12,27 +12,27 @@ let
       james-yu.latex-workshop
 
       # Haskell support.
-      haskell.language-haskell
-      haskell.haskell
+      #haskell.language-haskell
+      #haskell.haskell
 
-      rocq-prover.vsrocq
-      ms-vscode.wasm-wasi-core
-      ejgallego.coq-lsp
-      jetbrains-research.coqpilot
+      #rocq-prover.vsrocq
+      #ms-vscode.wasm-wasi-core
+      #ejgallego.coq-lsp
+      #jetbrains-research.coqpilot
 
       # Preview of .dot Graphviz diagrams.
-      efanzh.graphviz-preview
+      #efanzh.graphviz-preview
 
-      meraymond.idris-vscode
-      leanprover.lean4
-      ivan-m.twelf-extension-pack
+      #meraymond.idris-vscode
+      #leanprover.lean4
+      #ivan-m.twelf-extension-pack
 
       # Unison support. Installation of Unison itself: https://github.com/ceedubs/unison-nix/
-      unison-lang.unison
+      #unison-lang.unison
 
       # Athena support. Installation of Athena from source:
       # https://github.com/AthenaFoundation/athena/wiki/Building-Athena
-      athenafoundation.athena-language
+      #athenafoundation.athena-language
     ];
   };
 in

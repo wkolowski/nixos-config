@@ -115,29 +115,22 @@
     userborn.enable = true;
   };
 
+  # Useful: calibre, bleachbit, anki, libreoffice, gimp, graphviz.
   environment.systemPackages = with pkgs;
   [
-    kdePackages.konsole gnumake lshw usbutils pciutils shellcheck
+    kdePackages.konsole shellcheck
+    lshw usbutils pciutils gnumake
     gedit
     pass wl-clipboard # without wl-clipboard, pass -c doesn't work
-    bleachbit # ntfsprogs
-    restic
-    unstablePkgs.brave #firefox unstablePkgs.yt-dlp
-    # calibre # For converting between ebook formats. Tip: better use `nix-shell -p calibre`
-    rhythmbox
-    anki
-    libreoffice gimp
-
-    # Tools for YubiKey.
     yubikey-manager
-    yubioath-flutter
-    pcsclite
-
-    #nodePackages.node2nix # Useful when working with jsCoq.
-    gitFull
+    restic
+    unstablePkgs.brave
+    rhythmbox
+    
+    git
     #unstablePkgs.code-cursor
     #unstablePkgs.claude-code
-    unstablePkgs.codex
+    #unstablePkgs.codex
 
     /*
     (texlive.combine
@@ -150,10 +143,11 @@
         ;
       })
     */
-    #python3Packages.pygments graphviz
-    ghc haskellPackages.haskell-language-server
 
-    coq_8_20 coqPackages_8_20.coqide coqPackages_8_20.coq-lsp rocqPackages.vsrocq-language-server coqPackages_8_20.vscoq-language-server (lib.getBin coqPackages_8_20.vscoq-language-server)
+    #python3Packages.pygments graphviz
+    #ghc haskellPackages.haskell-language-server
+
+    #coq_8_20 coqPackages_8_20.coqide coqPackages_8_20.coq-lsp rocqPackages.vsrocq-language-server coqPackages_8_20.vscoq-language-server (lib.getBin coqPackages_8_20.vscoq-language-server)
 
     #agda
     #fstar
@@ -199,6 +193,8 @@
     # Password is cached for 15 minutes.
     settings.default-cache-ttl = 900;
   };
+
+  programs.git.config.core.quotePath = false;
 
   nix =
   {
